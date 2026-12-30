@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everyday AI Newsletter｜2026-12-30</title>
+  <style>
+    :root { color-scheme: light; --bg:#f6f7f4; --paper:#fff; --ink:#1f2933; --muted:#667085; --line:#d9ded6; --accent:#1769aa; --soft:#eef4f7; --green:#2f6f4e; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { width: min(900px, calc(100% - 28px)); margin: 0 auto; padding: 30px 0 48px; }
+    header { padding: 10px 0 24px; border-bottom: 1px solid var(--line); }
+    h1 { margin: 8px 0 12px; font-size: clamp(30px, 6vw, 48px); line-height: 1.08; letter-spacing: 0; }
+    h2 { margin: 34px 0 12px; font-size: 23px; line-height: 1.3; letter-spacing: 0; }
+    h3 { margin: 0 0 8px; font-size: 18px; line-height: 1.35; letter-spacing: 0; }
+    p { margin: 0 0 13px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    .meta { color: var(--muted); font-size: 14px; }
+    .lede { max-width: 760px; font-size: 18px; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .toc a { display: inline-block; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); font-size: 14px; text-decoration: none; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+    .metric, .block, .source { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; }
+    .metric { display: block; padding: 13px 14px; color: var(--ink); text-decoration: none; }
+    .metric strong { display: block; font-size: 25px; line-height: 1.1; }
+    .block, .source { padding: 18px; margin-top: 14px; }
+    .label { display: inline-block; margin-bottom: 9px; color: var(--green); font-size: 13px; font-weight: 700; }
+    .item { padding-top: 13px; margin-top: 13px; border-top: 1px solid var(--line); }
+    .item:first-of-type { padding-top: 0; margin-top: 0; border-top: 0; }
+    .quote { padding: 12px 14px; margin: 10px 0 12px; border-left: 4px solid #9ab7c9; background: var(--soft); color: #273746; }
+    ul { margin: 8px 0 0; padding-left: 22px; }
+    li { margin: 8px 0; }
+    footer { margin-top: 34px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    @media (max-width: 680px) { main { width: min(100% - 24px, 900px); padding-top: 22px; } .grid { grid-template-columns: 1fr; } .block, .source { padding: 15px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="meta">本次实际执行：12/30 20:43，Asia/Shanghai；收录当前 feed 中此前未推送过、且不晚于该时点的信息。</p>
+      <h1>Everyday AI Newsletter｜2026-12-30</h1>
+      <p class="lede">本期信息源以 X 为主，讨论重心从“智能体如何写代码”转向“智能体如何改变软件生产与个人计算”：一方面，多位一线开发者认为专家工程师在 AI 时代会获得更强的杠杆，个人化软件将由编码智能体完成最后一公里；另一方面，实时交互、输入阻塞与推理循环被摆上台面，成为智能体体验的关键瓶颈。创业侧则出现“AI 让创始人更多而非更少”的明确判断，同时夹杂对 AI 对齐、3D 生成内容与产品发布节奏的零散观察。整体形状是：技术乐观与工程现实主义并存，产品讨论开始从能力展示转向交互范式与专家工作流。</p>
+      <nav class="toc" aria-label="日报目录">
+        <a href="#what-happened">今天发生了什么</a>
+        <a href="#source-overview">信息源更新概览</a>
+        <a href="#product-signals">产品与观点线索</a>
+        <a href="#watch-questions">可继续观察的问题</a>
+      </nav>
+      <div class="grid">
+        <a class="metric" href="#x-updates"><strong>23</strong><span class="meta">X 更新的信息</span></a>
+        <a class="metric" href="#podcasts"><strong>0</strong><span class="meta">播客</span></a>
+        <a class="metric" href="#blogs"><strong>0</strong><span class="meta">博客</span></a>
+      </div>
+    </header>
+
+    <section id="what-happened">
+      <h2>今天发生了什么</h2>
+      
+      <div class="block">
+        <span class="label">智能体与软件生产</span>
+        <h3>编码智能体把软件生产推向“个人化编译”时代</h3>
+        <p>Guillermo Rauch 用 Gentoo 编译整个系统的旧事类比当下：基础模块来自开源，但最后一公里的软件组合、安全与验证将由编码智能体完成，个人化软件可能从“酷”变成“必要”。他同时观察到，真正令人印象深刻的 AI 成果几乎都来自每天思考软件的资深工程师，AI 对专家有“富者愈富”效应，非专家往往卡在性能与产品可用性的最后一公里。Garry Tan 则从创业角度给出呼应：AI 会在公司建设的很多工作上超过人类，资源与智能的稀缺性下降，因此会有更多创始人，而不是创始人被淘汰。</p>
+        <p>为什么可能重要：这组讨论把“智能体写代码”从效率工具提升到软件生产结构变化：专家经验仍是质量瓶颈，但创业门槛可能因智能体而降低。对产品与创业团队而言，值得关注的是如何把智能体嵌入最后一公里的验证与组合，而不是只做代码生成。</p>
+        <p class="meta">信息来源：<a href="#x-3">Guillermo Rauch</a>，<a href="#x-11">Garry Tan</a>，<a href="#x-12">Garry Tan</a>，<a href="#x-16">Guillermo Rauch</a></p>
+      </div>
+
+      <div class="block">
+        <span class="label">实时交互与智能体体验</span>
+        <h3>实时智能与输入阻塞成为智能体体验的下一个瓶颈</h3>
+        <p>Swyx 提出一个尖锐判断：通用人工智能的必要且充分条件之一是“人类水平的实时智能”，而输入阻塞式的压缩是反模式，Codex、ClaudeCode 等至今仍存在这一问题；他认为思维链与循环推理每代都在变高效，但对普通用户和深度专注的同步协作来说是死路，SkyDive、Thinky Interaction、Gemini Live 本月发布是朝正确方向的大幅回摆。Nan Yu 则从个人工具角度提到用 SkyDive 清理 Apple 自动填充里的旧地址和过期信用卡，显示这类实时交互产品已进入日常清理与个人数据管理场景。</p>
+        <p>为什么可能重要：如果实时交互成为智能体的核心体验指标，产品设计就不能只优化单次回答质量，而要重新考虑输入阻塞、后台压缩与同步协作的交互方式。SkyDive 等产品被同时用于编程讨论和个人数据清理，说明实时智能体的使用场景正在从开发扩展到个人事务。</p>
+        <p class="meta">信息来源：<a href="#x-10">Swyx</a>，<a href="#x-8">Nan Yu</a></p>
+      </div>
+
+      <div class="block">
+        <span class="label">AI 对齐与内容生成</span>
+        <h3>对齐争议与 3D 生成内容同时进入公共讨论</h3>
+        <p>Amjad Masad 用“AI alignment with theft and genocide”表达对当前对齐讨论的强烈质疑，并另发“3D slop era”指向 3D 生成内容泛滥的阶段。两条内容都带有讽刺意味，但分别触及 AI 对齐的伦理争议与生成内容的质量问题。</p>
+        <p>为什么可能重要：对齐议题正在从技术圈内部讨论外溢为公共表达，而“3D slop”则提示生成内容的质量与审美问题会随模态扩展而放大。两者都提醒产品团队：能力扩展的同时，价值对齐与内容质量仍是需要持续观察的变量。</p>
+        <p class="meta">信息来源：<a href="#x-6">Amjad Masad</a>，<a href="#x-9">Amjad Masad</a></p>
+      </div>
+
+      <div class="block">
+        <span class="label">产品发布与用户反馈</span>
+        <h3>产品团队在假期前推进发布并公开征集改进问题</h3>
+        <p>Thibault Sottiaux 表示一项更新正在推进，将在太平洋时间下午 6 点前传播完成，并称这是“最近最后一次，让它有意义”；随后他又向用户征集“明年第一件应该改进的事”，询问哪些功能更复杂或没有按预期工作。两条内容共同呈现出一个产品团队在发布节点前后与用户直接沟通的节奏。</p>
+        <p>为什么可能重要：发布窗口与公开征集反馈同时出现，说明产品团队在假期前仍保持与用户的直接对话。对观察者而言，这是跟踪该产品下一轮改进方向的线索，但具体更新内容在来源中未展开。</p>
+        <p class="meta">信息来源：<a href="#x-4">Thibault Sottiaux</a>，<a href="#x-18">Thibault Sottiaux</a></p>
+      </div>
+    </section>
+
+    <section id="source-overview">
+      <h2>信息源更新概览</h2>
+      <div class="source" id="x-updates"><span class="label">X 更新的信息</span>
+        <div class="item" id="x-1">
+          <p class="meta">12/30 13:50</p>
+          <h3>Swyx 的 X 更新</h3>
+          <div class="quote">Swyx 调侃：如果成功入侵 Google 并外泄模型权重，却唯独没拿到 Neon，那场面会很讽刺。</div>
+          <p><a href="https://x.com/swyx/status/2138150729554829402" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-2">
+          <p class="meta">12/30 13:27</p>
+          <h3>Zara Zhang 的 X 更新</h3>
+          <div class="quote">Zara Zhang 转发一个链接，称其是“疯狂的兔子洞”，未展开具体内容。</div>
+          <p><a href="https://x.com/zarazhangrui/status/2138144928194842827" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-3">
+          <p class="meta">12/30 09:53</p>
+          <h3>Guillermo Rauch 的 X 更新</h3>
+          <div class="quote">Guillermo Rauch 回忆 Gentoo 从源码编译整个系统的年代，认为个人计算正进入类似阶段：软件由编码智能体个性化构建、安全验证，基础模块来自开源，最后一公里由智能体完成。</div>
+          <p><a href="https://x.com/rauchg/status/2138091180613398757" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-4">
+          <p class="meta">12/30 09:37</p>
+          <h3>Thibault Sottiaux 的 X 更新</h3>
+          <div class="quote">Thibault Sottiaux 表示一项更新正在推进，将在太平洋时间下午 6 点前传播完成，并称这是最近最后一次，祝大家假期愉快。</div>
+          <p><a href="https://x.com/thsottiaux/status/2138086935554113935" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-5">
+          <p class="meta">12/30 08:48</p>
+          <h3>Swyx 的 X 更新</h3>
+          <div class="quote">Swyx 说 Latent Space 喜欢推荐新锐创作者，提到 Pragmatic Engineer，并希望其 Substack 发展顺利。</div>
+          <p><a href="https://x.com/swyx/status/2138074809145917542" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-6">
+          <p class="meta">12/30 08:40</p>
+          <h3>Amjad Masad 的 X 更新</h3>
+          <div class="quote">Amjad Masad 用“AI alignment with theft and genocide”表达对当前 AI 对齐讨论的强烈质疑。</div>
+          <p><a href="https://x.com/amasad/status/2138072611011621004" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-7">
+          <p class="meta">12/30 08:08</p>
+          <h3>Thibault Sottiaux 的 X 更新</h3>
+          <div class="quote">Thibault Sottiaux 发问“什么时候是好时机？”，未提供更多上下文。</div>
+          <p><a href="https://x.com/thsottiaux/status/2138064766333804799" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-8">
+          <p class="meta">12/30 07:49</p>
+          <h3>Nan Yu 的 X 更新</h3>
+          <div class="quote">Nan Yu 建议用 SkyDive 清理 Apple 自动填充中保存的旧地址和过期信用卡。</div>
+          <p><a href="https://x.com/thenanyu/status/2138059920809632148" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-9">
+          <p class="meta">12/30 07:13</p>
+          <h3>Amjad Masad 的 X 更新</h3>
+          <div class="quote">Amjad Masad 用“3D slop era”形容当前 3D 生成内容泛滥的阶段。</div>
+          <p><a href="https://x.com/amasad/status/2138050687787221395" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-10">
+          <p class="meta">12/30 06:39</p>
+          <h3>Swyx 的 X 更新</h3>
+          <div class="quote">Swyx 提出通用人工智能需要人类水平的实时智能，批评输入阻塞式压缩是反模式，认为思维链与循环推理对普通用户和同步协作是死路，并称 SkyDive、Thinky Interaction、Gemini Live 是朝正确方向的回摆。</div>
+          <p><a href="https://x.com/swyx/status/2138042198377803999" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-11">
+          <p class="meta">12/30 06:28</p>
+          <h3>Garry Tan 的 X 更新</h3>
+          <div class="quote">Garry Tan 认为 AI 会在公司建设的很多工作上超过人类，资源与智能的稀缺性下降，因此会有更多创始人，而不是创始人被淘汰。</div>
+          <p><a href="https://x.com/garrytan/status/2138039505995419876" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-12">
+          <p class="meta">12/30 06:16</p>
+          <h3>Garry Tan 的 X 更新</h3>
+          <div class="quote">Garry Tan 为 Alexandr Wang 的言论辩护，称其原话包含“我们”且被纽约时报标题断章取义；他不同意 AI 让创始人过时，认为 AI 会让创始人更多。</div>
+          <p><a href="https://x.com/garrytan/status/2138036358736392320" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-13">
+          <p class="meta">12/30 06:12</p>
+          <h3>Peter Yang 的 X 更新</h3>
+          <div class="quote">Peter Yang 分享在日本旅行时，两个女儿因在木地板上不脱鞋而让一些老人受惊的经历。</div>
+          <p><a href="https://x.com/petergyang/status/2138035394331758634" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-14">
+          <p class="meta">12/30 05:21</p>
+          <h3>Zara Zhang 的 X 更新</h3>
+          <div class="quote">Zara Zhang 发布一个链接，未附具体说明。</div>
+          <p><a href="https://x.com/zarazhangrui/status/2138022680481968609" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-15">
+          <p class="meta">12/30 05:21</p>
+          <h3>Zara Zhang 的 X 更新</h3>
+          <div class="quote">Zara Zhang 分享一份中国风 2027 年日历，称其帮助赚钱和省钱，并可打印。</div>
+          <p><a href="https://x.com/zarazhangrui/status/2138022547883241856" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-16">
+          <p class="meta">12/30 04:21</p>
+          <h3>Guillermo Rauch 的 X 更新</h3>
+          <div class="quote">Guillermo Rauch 观察到令人印象深刻的 AI 成果几乎都来自资深工程师，AI 对专家有“富者愈富”效应，非专家常卡在性能与产品可用性的最后一公里。</div>
+          <p><a href="https://x.com/rauchg/status/2138007487752372594" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-17">
+          <p class="meta">12/30 03:04</p>
+          <h3>Nan Yu 的 X 更新</h3>
+          <div class="quote">Nan Yu 发帖称“现在我们可以得到 Luka 了”，并附链接，具体所指未展开。</div>
+          <p><a href="https://x.com/thenanyu/status/2137988096197378496" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-18">
+          <p class="meta">12/30 02:32</p>
+          <h3>Thibault Sottiaux 的 X 更新</h3>
+          <div class="quote">Thibault Sottiaux 向用户征集明年第一件应该改进的事，询问哪些功能更复杂或没有按预期工作。</div>
+          <p><a href="https://x.com/thsottiaux/status/2137980066672112019" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-19">
+          <p class="meta">12/30 02:08</p>
+          <h3>Aditya Agarwal 的 X 更新</h3>
+          <div class="quote">Aditya Agarwal 发布一个链接，未附文字说明。</div>
+          <p><a href="https://x.com/adityaag/status/2137973938475147596" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-20">
+          <p class="meta">12/29 22:54</p>
+          <h3>Dan Shipper 的 X 更新</h3>
+          <div class="quote">Dan Shipper 发帖“few”并附链接，内容未展开。</div>
+          <p><a href="https://x.com/danshipper/status/2137925211043364898" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-21">
+          <p class="meta">12/29 22:21</p>
+          <h3>Matt Turck 的 X 更新</h3>
+          <div class="quote">Matt Turck 观察到法国以不到世界 1% 的人口却在 X 上引发大量讨论，称其营销策略最佳。</div>
+          <p><a href="https://x.com/mattturck/status/2137916819474419864" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-22">
+          <p class="meta">12/29 17:06</p>
+          <h3>Dan Shipper 的 X 更新</h3>
+          <div class="quote">Dan Shipper 提出：品味不是一个“东西”，一旦它变成东西，就不再是品味。</div>
+          <p><a href="https://x.com/danshipper/status/2137837529751494941" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-23">
+          <p class="meta">12/29 14:51</p>
+          <h3>Amjad Masad 的 X 更新</h3>
+          <div class="quote">Amjad Masad 提出哲学式问题：如果黎曼猜想被解决却无人理解，它还算被解决吗。</div>
+          <p><a href="https://x.com/amasad/status/2137803751914405904" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div></div>
+      <div class="source" id="podcasts"><span class="label">播客</span><p>本窗口暂无播客更新。</p></div>
+      <div class="source" id="blogs"><span class="label">博客</span><p>本窗口暂无博客更新。</p></div>
+    </section>
+
+    <section id="product-signals">
+      <h2>产品与观点线索</h2>
+      <div class="block">
+        <ul>
+          <li>编码智能体正在从代码生成走向“最后一公里”的软件组合、安全验证与个性化构建，专家工程师的经验仍是质量分水岭。</li>
+<li>实时交互与输入阻塞成为智能体体验的关键设计问题，SkyDive、Thinky Interaction、Gemini Live 被一线开发者视为方向性产品。</li>
+<li>SkyDive 被用于清理 Apple 自动填充中的旧地址与过期信用卡，显示实时智能体开始进入个人数据管理场景。</li>
+<li>Garry Tan 的判断是 AI 降低资源与智能稀缺性，从而增加创始人数量，而非让创始人过时。</li>
+<li>3D 生成内容进入“slop”讨论，提示多模态生成的质量与审美问题会随能力扩展而放大。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="watch-questions">
+      <h2>可继续观察的问题</h2>
+      <div class="block">
+        <ul>
+          <li>编码智能体能否真正解决软件最后一公里的性能与可用性问题，还是仍依赖资深工程师把关？</li>
+<li>实时智能体产品会如何替代输入阻塞式压缩，成为同步协作的默认交互方式？</li>
+<li>AI 降低创业门槛后，创始人数量增加会带来怎样的产品与市场结构变化？</li>
+<li>3D 生成内容的质量问题会催生哪些新的筛选、编辑与审美工具？</li>
+<li>产品团队在假期前推进的更新与公开征集反馈，会在明年第一季度转化为哪些具体改进？</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <p>Generated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders</p>
+    </footer>
+  </main>
+</body>
+</html>
