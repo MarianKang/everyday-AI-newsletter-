@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everyday AI Newsletter｜2026-12-31</title>
+  <style>
+    :root { color-scheme: light; --bg:#f6f7f4; --paper:#fff; --ink:#1f2933; --muted:#667085; --line:#d9ded6; --accent:#1769aa; --soft:#eef4f7; --green:#2f6f4e; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { width: min(900px, calc(100% - 28px)); margin: 0 auto; padding: 30px 0 48px; }
+    header { padding: 10px 0 24px; border-bottom: 1px solid var(--line); }
+    h1 { margin: 8px 0 12px; font-size: clamp(30px, 6vw, 48px); line-height: 1.08; letter-spacing: 0; }
+    h2 { margin: 34px 0 12px; font-size: 23px; line-height: 1.3; letter-spacing: 0; }
+    h3 { margin: 0 0 8px; font-size: 18px; line-height: 1.35; letter-spacing: 0; }
+    p { margin: 0 0 13px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    .meta { color: var(--muted); font-size: 14px; }
+    .lede { max-width: 760px; font-size: 18px; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .toc a { display: inline-block; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); font-size: 14px; text-decoration: none; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+    .metric, .block, .source { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; }
+    .metric { display: block; padding: 13px 14px; color: var(--ink); text-decoration: none; }
+    .metric strong { display: block; font-size: 25px; line-height: 1.1; }
+    .block, .source { padding: 18px; margin-top: 14px; }
+    .label { display: inline-block; margin-bottom: 9px; color: var(--green); font-size: 13px; font-weight: 700; }
+    .item { padding-top: 13px; margin-top: 13px; border-top: 1px solid var(--line); }
+    .item:first-of-type { padding-top: 0; margin-top: 0; border-top: 0; }
+    .quote { padding: 12px 14px; margin: 10px 0 12px; border-left: 4px solid #9ab7c9; background: var(--soft); color: #273746; }
+    ul { margin: 8px 0 0; padding-left: 22px; }
+    li { margin: 8px 0; }
+    footer { margin-top: 34px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    @media (max-width: 680px) { main { width: min(100% - 24px, 900px); padding-top: 22px; } .grid { grid-template-columns: 1fr; } .block, .source { padding: 15px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="meta">本次实际执行：12/31 20:58，Asia/Shanghai；收录当前 feed 中此前未推送过、且不晚于该时点的信息。</p>
+      <h1>Everyday AI Newsletter｜2026-12-31</h1>
+      <p class="lede">本期信息源以 X 为主，整体呈现三条并行的线索：一是 OpenAI 侧对 12 月密集发布与额度策略的公开致歉，把“发布节奏与开发者体验”推到台前；二是围绕 AI 写作检测、模型“人格”与智能体原生软件的讨论，反映出行业从能力竞赛转向信任、体验与工作流重构；三是 Vercel、AI Engineer 等工程侧信号，指向安全基线、评测与系统化工程议题。整体形状是“产品发布后的信任修复 + 工程与评测体系补课 + 对 AI 社会影响的早期观察”，而非单一模型能力突破。</p>
+      <nav class="toc" aria-label="日报目录">
+        <a href="#what-happened">今天发生了什么</a>
+        <a href="#source-overview">信息源更新概览</a>
+        <a href="#product-signals">产品与观点线索</a>
+        <a href="#watch-questions">可继续观察的问题</a>
+      </nav>
+      <div class="grid">
+        <a class="metric" href="#x-updates"><strong>19</strong><span class="meta">X 更新的信息</span></a>
+        <a class="metric" href="#podcasts"><strong>0</strong><span class="meta">播客</span></a>
+        <a class="metric" href="#blogs"><strong>0</strong><span class="meta">博客</span></a>
+      </div>
+    </header>
+
+    <section id="what-happened">
+      <h2>今天发生了什么</h2>
+      
+      <div class="block">
+        <span class="label">发布节奏与开发者信任</span>
+        <h3>密集发布之后，OpenAI 为额度策略公开致歉</h3>
+        <p>Thibault Sottiaux 就 12 月集中上线 GPT-6.3 Astra、原生音视频理解、Codex 持久模式、Skydive、GPT-Live-1.2 与 GPT-Ada 等产品表示歉意，承认发布过于密集、透明度不足；他说明 Astra 的 3 倍用量在消耗中下降，并确认限流由人工决定、本次由他本人关闭限流，承诺改善开发者体验。</p>
+        <p>为什么可能重要：这是本期最直接的产品治理信号：模型与智能体产品的高频发布正在与配额、限流等运营机制产生摩擦，开发者体验成为竞争要素。</p>
+        <p class="meta">信息来源：<a href="#x-2">Thibault Sottiaux</a></p>
+      </div>
+
+      <div class="block">
+        <span class="label">AI 写作检测与信任</span>
+        <h3>AI 写作检测的误报争议：工具可信度被公开质疑</h3>
+        <p>Swyx 批评 Pangram 的误报率“高得惊人”，质疑其句级检测宣传，认为在未知模型的前提下难以积累足够信息量来给出“100% 置信度”，并指出长期写作的人本身就可能让 AI 文风像自己；他呼吁关注实际伤害而非纠缠措辞。</p>
+        <p>为什么可能重要：随着 AI 写作检测被用于内容审核与声誉判断，误报会直接转化为对人的指控，检测工具的可信度与商业宣传边界值得持续观察。</p>
+        <p class="meta">信息来源：<a href="#x-5">Swyx</a></p>
+      </div>
+
+      <div class="block">
+        <span class="label">模型人格与用户偏好</span>
+        <h3>对普通人而言，模型“人格”可能比智能更重要</h3>
+        <p>Peter Yang 认为对大多数普通用户来说，智能并非模型最重要的属性，人们更偏好“智能足够好 + 人格出色”的 AI。</p>
+        <p>为什么可能重要：这提示产品竞争点正从基准分数转向交互体验与人格设定，对面向大众的 AI 产品定位有直接参考意义。</p>
+        <p class="meta">信息来源：<a href="#x-9">Peter Yang</a></p>
+      </div>
+
+      <div class="block">
+        <span class="label">智能体原生软件与年度复盘</span>
+        <h3>Dan Shipper 复盘 2026 预测：智能体原生软件与知识工作者的终端迁移</h3>
+        <p>Dan Shipper 回顾一年前对 2026 的预测并逐条打分，涉及智能体原生软件之年、AI 订阅成为新的“手机流量套餐”、Cursor 预测失误、知识工作者离开终端、Proof 成为基准、两人“海盗+架构师”团队、公司级智能体优于个人智能体、AI 创造更多工作而非大规模失业等议题。</p>
+        <p>为什么可能重要：这是一份少见的公开自我纠错式年度复盘，可作为判断智能体产品形态与知识工作流变化方向的参照。</p>
+        <p class="meta">信息来源：<a href="#x-17">Dan Shipper</a></p>
+      </div>
+
+      <div class="block">
+        <span class="label">工程安全与系统化议题</span>
+        <h3>Vercel 更新安全指引，AI Engineer 公布 2027 首批议题</h3>
+        <p>Guillermo Rauch 表示已更新相关指引，P-256/Ed25519 正式弃用，并强调 Vercel 在安全上的保障；Swyx 公布 AI Engineer 2027 首批议题，覆盖评测、图、安全、前沿 AI、主权 AI、上下文（MCP）、结果引擎、可验证系统、System One 模型、产品工程与技术领导力，征稿即将截止。</p>
+        <p>为什么可能重要：两条信号共同指向工程侧的系统化补课：密码学基线更新与评测、安全、可验证系统等议题正在成为行业会议的正式主题。</p>
+        <p class="meta">信息来源：<a href="#x-3">Guillermo Rauch</a>，<a href="#x-7">Guillermo Rauch</a>，<a href="#x-10">Swyx</a></p>
+      </div>
+
+      <div class="block">
+        <span class="label">AI 在医疗与专业工作中的早期影响</span>
+        <h3>从患者提问质量到编码体验：AI 影响的早期指标</h3>
+        <p>Madhu Guru 提出 AI 对医疗的影响可能先体现在患者带着 AI 研究结果与医生对话的质量上，并分享两位医生对其 AI 研究笔记中假设与检查建议的认可；Aaron Levie 则认为编码是少数专家不愿回到过去的领域，因为时间从繁琐工作转向有趣部分，反馈周期从数月缩短到数天，并提到医生、建筑师、律师等也有类似迹象。</p>
+        <p>为什么可能重要：两者都在寻找 AI 影响的“先行指标”，而非等待滞后的结果数据，这对评估专业服务领域的实际收益有参考价值。</p>
+        <p class="meta">信息来源：<a href="#x-11">Madhu Guru</a>，<a href="#x-19">Aaron Levie</a></p>
+      </div>
+    </section>
+
+    <section id="source-overview">
+      <h2>信息源更新概览</h2>
+      <div class="source" id="x-updates"><span class="label">X 更新的信息</span>
+        <div class="item" id="x-1">
+          <p class="meta">12/31 12:20</p>
+          <h3>Peter Yang 的 X 更新</h3>
+          <div class="quote">Peter Yang 推广其免费的 AI 与产品指南通讯，称已有 11 万以上订阅者。</div>
+          <p><a href="https://x.com/petergyang/status/2138490568531669016" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-2">
+          <p class="meta">12/31 12:13</p>
+          <h3>Thibault Sottiaux 的 X 更新</h3>
+          <div class="quote">Thibault Sottiaux 为 12 月过于密集的发布致歉，承认透明度不足；说明 Astra 的 3 倍用量在消耗中下降，限流由人工决定且本次由他本人关闭，承诺改善开发者体验。</div>
+          <p><a href="https://x.com/thsottiaux/status/2138488687654748540" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-3">
+          <p class="meta">12/31 11:46</p>
+          <h3>Guillermo Rauch 的 X 更新</h3>
+          <div class="quote">Guillermo Rauch 表示已更新相关指引，P-256/Ed25519 正式弃用。</div>
+          <p><a href="https://x.com/rauchg/status/2138481898263556439" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-4">
+          <p class="meta">12/31 10:21</p>
+          <h3>Peter Yang 的 X 更新</h3>
+          <div class="quote">Peter Yang 预测 HBO 新版《哈利·波特》完结后热度将超过《权力的游戏》，并称结局已写好、适合与孩子一起看。</div>
+          <p><a href="https://x.com/petergyang/status/2138460521330598397" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-5">
+          <p class="meta">12/31 10:05</p>
+          <h3>Swyx 的 X 更新</h3>
+          <div class="quote">Swyx 批评 Pangram 的 AI 写作检测误报率过高，质疑句级检测宣传与“100% 置信度”说法，呼吁关注实际伤害而非纠缠措辞。</div>
+          <p><a href="https://x.com/swyx/status/2138456364330443216" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-6">
+          <p class="meta">12/31 09:59</p>
+          <h3>Zara Zhang 的 X 更新</h3>
+          <div class="quote">Zara Zhang 称在 48 小时内为 20 多人重设计了网站，作为圣诞礼物。</div>
+          <p><a href="https://x.com/zarazhangrui/status/2138455042109985173" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-7">
+          <p class="meta">12/31 09:55</p>
+          <h3>Guillermo Rauch 的 X 更新</h3>
+          <div class="quote">Guillermo Rauch 表示 Vercel 在安全方面提供保障。</div>
+          <p><a href="https://x.com/rauchg/status/2138454083388518872" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-8">
+          <p class="meta">12/31 09:45</p>
+          <h3>Guillermo Rauch 的 X 更新</h3>
+          <div class="quote">Guillermo Rauch 用“每粒沙是一个已合并的 PR”形容 2026 年的加速，并预期 2027 年更快。</div>
+          <p><a href="https://x.com/rauchg/status/2138451554386813098" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-9">
+          <p class="meta">12/31 09:13</p>
+          <h3>Peter Yang 的 X 更新</h3>
+          <div class="quote">Peter Yang 认为对大多数普通人来说，模型智能不如“智能足够好 + 人格出色”重要。</div>
+          <p><a href="https://x.com/petergyang/status/2138443332359700723" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-10">
+          <p class="meta">12/31 08:26</p>
+          <h3>Swyx 的 X 更新</h3>
+          <div class="quote">Swyx 公布 AI Engineer 2027 首批议题，覆盖评测、图、安全、前沿 AI、主权 AI、上下文（MCP）、结果引擎、可验证系统、System One 模型、产品工程与技术领导力，征稿即将截止。</div>
+          <p><a href="https://x.com/swyx/status/2138431656059109403" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-11">
+          <p class="meta">12/31 07:18</p>
+          <h3>Madhu Guru 的 X 更新</h3>
+          <div class="quote">Madhu Guru 提出 AI 对医疗的影响可能先体现在患者与医生对话的质量上，并分享医生对其 AI 研究笔记中假设与检查建议的认可。</div>
+          <p><a href="https://x.com/realmadhuguru/status/2138414517575107061" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-12">
+          <p class="meta">12/31 06:26</p>
+          <h3>Zara Zhang 的 X 更新</h3>
+          <div class="quote">Zara Zhang 发布了一条链接，未附更多说明。</div>
+          <p><a href="https://x.com/zarazhangrui/status/2138401420961546547" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-13">
+          <p class="meta">12/31 06:26</p>
+          <h3>Zara Zhang 的 X 更新</h3>
+          <div class="quote">Zara Zhang 制作了 2027 年可打印日历。</div>
+          <p><a href="https://x.com/zarazhangrui/status/2138401350375633297" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-14">
+          <p class="meta">12/31 04:49</p>
+          <h3>Swyx 的 X 更新</h3>
+          <div class="quote">Swyx 提到 Latent Space 上有 AI Engineer 悉尼站演讲的完整幻灯片与视频。</div>
+          <p><a href="https://x.com/swyx/status/2138376846370885756" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-15">
+          <p class="meta">12/31 01:54</p>
+          <h3>Matt Turck 的 X 更新</h3>
+          <div class="quote">Matt Turck 指出顶尖机构存在自我强化循环：常春藤录取已被预验证的孩子、顶级风投挑选最易被理解的创始人、顶级投行选择最可能被收购的公司。</div>
+          <p><a href="https://x.com/mattturck/status/2138332816811450601" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-16">
+          <p class="meta">12/30 23:49</p>
+          <h3>Nikunj Kothari 的 X 更新</h3>
+          <div class="quote">Nikunj Kothari 分享四代人相聚的感言，告别 Udaipur。</div>
+          <p><a href="https://x.com/nikunj/status/2138301538154291267" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-17">
+          <p class="meta">12/30 22:00</p>
+          <h3>Dan Shipper 的 X 更新</h3>
+          <div class="quote">Dan Shipper 复盘一年前对 2026 的预测并逐条打分，涉及智能体原生软件、AI 订阅、Cursor 预测失误、知识工作者离开终端、Proof 基准、两人团队、公司级智能体、AI 与就业等议题。</div>
+          <p><a href="https://x.com/danshipper/status/2138273921585774879" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-18">
+          <p class="meta">12/30 16:16</p>
+          <h3>Amjad Masad 的 X 更新</h3>
+          <div class="quote">Amjad Masad 批评部分 AI 从业者的敌意立场，支持 Jensen Huang 关于 AI 应作为人类可控、人人可用的工具以及 AI 安全是可解决技术问题的观点。</div>
+          <p><a href="https://x.com/amasad/status/2138187559565971732" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-19">
+          <p class="meta">12/30 14:33</p>
+          <h3>Aaron Levie 的 X 更新</h3>
+          <div class="quote">Aaron Levie 认为编码是少数专家不愿回到过去的领域，时间从繁琐工作转向有趣部分，反馈周期从数月缩短到数天，并提到医生、建筑师、律师等也有类似迹象。</div>
+          <p><a href="https://x.com/levie/status/2138161568659677228" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div></div>
+      <div class="source" id="podcasts"><span class="label">播客</span><p>本窗口暂无播客更新。</p></div>
+      <div class="source" id="blogs"><span class="label">博客</span><p>本窗口暂无博客更新。</p></div>
+    </section>
+
+    <section id="product-signals">
+      <h2>产品与观点线索</h2>
+      <div class="block">
+        <ul>
+          <li>OpenAI 侧公开承认发布节奏与限流策略问题，并承诺改善开发者体验，说明配额与透明度正成为模型产品的运营竞争点。</li>
+<li>AI 写作检测工具被公开质疑误报率，检测类产品的可信度与宣传边界可能成为新的争议焦点。</li>
+<li>“智能足够好 + 人格出色”被视为普通用户偏好，提示面向大众的 AI 产品应重视人格设定与交互体验。</li>
+<li>智能体原生软件、公司级智能体优于个人智能体等观点，指向企业侧智能体产品的组织形态选择。</li>
+<li>Vercel 弃用 P-256/Ed25519 并强调安全保障，反映工程侧安全基线在持续更新。</li>
+<li>AI Engineer 2027 议题覆盖评测、安全、可验证系统、上下文（MCP）等，说明工程化与可验证性正成为行业会议主线。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="watch-questions">
+      <h2>可继续观察的问题</h2>
+      <div class="block">
+        <ul>
+          <li>OpenAI 的限流与配额策略是否会随开发者反馈做出制度化调整，而非依赖人工干预？</li>
+<li>AI 写作检测工具在误报争议后，是否会公开更透明的置信度与评测方法？</li>
+<li>“人格优先”的模型偏好是否会转化为产品层面的差异化竞争，而非仅停留在讨论？</li>
+<li>公司级智能体与个人智能体的路线之争，会在 2027 年出现更明确的企业采用数据吗？</li>
+<li>AI 在医疗等专业领域的早期影响指标，是否会出现可量化的研究数据？</li>
+<li>AI Engineer 2027 的评测、安全与可验证系统议题，是否会形成可复用的工程标准？</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <p>Generated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders</p>
+    </footer>
+  </main>
+</body>
+</html>
