@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Everyday AI Newsletter｜2026-12-31</title>
+  <title>Everyday AI Newsletter｜2027-01-01</title>
   <style>
     :root { color-scheme: light; --bg:#f6f7f4; --paper:#fff; --ink:#1f2933; --muted:#667085; --line:#d9ded6; --accent:#1769aa; --soft:#eef4f7; --green:#2f6f4e; }
     * { box-sizing: border-box; }
@@ -37,9 +37,9 @@
 <body>
   <main>
     <header>
-      <p class="meta">本次实际执行：12/31 20:58，Asia/Shanghai；收录当前 feed 中此前未推送过、且不晚于该时点的信息。</p>
-      <h1>Everyday AI Newsletter｜2026-12-31</h1>
-      <p class="lede">本期信息源以 X 为主，整体呈现三条并行的线索：一是 OpenAI 侧对 12 月密集发布与额度策略的公开致歉，把“发布节奏与开发者体验”推到台前；二是围绕 AI 写作检测、模型“人格”与智能体原生软件的讨论，反映出行业从能力竞赛转向信任、体验与工作流重构；三是 Vercel、AI Engineer 等工程侧信号，指向安全基线、评测与系统化工程议题。整体形状是“产品发布后的信任修复 + 工程与评测体系补课 + 对 AI 社会影响的早期观察”，而非单一模型能力突破。</p>
+      <p class="meta">本次实际执行：01/01 21:31，Asia/Shanghai；收录当前 feed 中此前未推送过、且不晚于该时点的信息。</p>
+      <h1>Everyday AI Newsletter｜2027-01-01</h1>
+      <p class="lede">本期整体看，更新主要集中在模型路由与成本效率、智能体与开发工作流、内容形态与创作者互动。比较值得留意的是：开发工具正在从“能生成”进入“能管理复杂任务”的阶段，模型路由和成本效率开始成为应用层产品能力，而内容与创业生态里的信号也在提醒我们，AI 产品不只是技术性能，还包括人、组织和分发方式。</p>
       <nav class="toc" aria-label="日报目录">
         <a href="#what-happened">今天发生了什么</a>
         <a href="#source-overview">信息源更新概览</a>
@@ -47,7 +47,7 @@
         <a href="#watch-questions">可继续观察的问题</a>
       </nav>
       <div class="grid">
-        <a class="metric" href="#x-updates"><strong>19</strong><span class="meta">X 更新的信息</span></a>
+        <a class="metric" href="#x-updates"><strong>31</strong><span class="meta">X 更新的信息</span></a>
         <a class="metric" href="#podcasts"><strong>0</strong><span class="meta">播客</span></a>
         <a class="metric" href="#blogs"><strong>0</strong><span class="meta">博客</span></a>
       </div>
@@ -57,51 +57,35 @@
       <h2>今天发生了什么</h2>
       
       <div class="block">
-        <span class="label">发布节奏与开发者信任</span>
-        <h3>密集发布之后，OpenAI 为额度策略公开致歉</h3>
-        <p>Thibault Sottiaux 就 12 月集中上线 GPT-6.3 Astra、原生音视频理解、Codex 持久模式、Skydive、GPT-Live-1.2 与 GPT-Ada 等产品表示歉意，承认发布过于密集、透明度不足；他说明 Astra 的 3 倍用量在消耗中下降，并确认限流由人工决定、本次由他本人关闭限流，承诺改善开发者体验。</p>
-        <p>为什么可能重要：这是本期最直接的产品治理信号：模型与智能体产品的高频发布正在与配额、限流等运营机制产生摩擦，开发者体验成为竞争要素。</p>
-        <p class="meta">信息来源：<a href="#x-2">Thibault Sottiaux</a></p>
+        <span class="label">模型路由与成本效率</span>
+        <h3>模型路由正在从工程细节变成应用层产品能力</h3>
+        <p>Garry Tan 讨论了模型选择、成本或任务路由问题，重点是如何在质量、速度和价格之间做取舍。 / Amjad Masad 有一条窗口内更新，原文信息较短，先作为补充动态保留。 / Aaron Levie 讨论了模型选择、成本或任务路由问题，重点是如何在质量、速度和价格之间做取舍。</p>
+        <p>为什么可能重要：当企业真正开始大规模使用大语言模型，成本和质量的取舍就会变成产品问题。谁能知道某个任务该用强模型、便宜模型还是开源模型，谁就能在效果和成本之间做出更好的产品设计。</p>
+        <p class="meta">信息来源：<a href="#x-9">Garry Tan</a>，<a href="#x-23">Amjad Masad</a>，<a href="#x-25">Aaron Levie</a></p>
       </div>
 
       <div class="block">
-        <span class="label">AI 写作检测与信任</span>
-        <h3>AI 写作检测的误报争议：工具可信度被公开质疑</h3>
-        <p>Swyx 批评 Pangram 的误报率“高得惊人”，质疑其句级检测宣传，认为在未知模型的前提下难以积累足够信息量来给出“100% 置信度”，并指出长期写作的人本身就可能让 AI 文风像自己；他呼吁关注实际伤害而非纠缠措辞。</p>
-        <p>为什么可能重要：随着 AI 写作检测被用于内容审核与声誉判断，误报会直接转化为对人的指控，检测工具的可信度与商业宣传边界值得持续观察。</p>
-        <p class="meta">信息来源：<a href="#x-5">Swyx</a></p>
+        <span class="label">智能体与开发工作流</span>
+        <h3>智能体编码和开发工作流继续变得更上头，也更需要管理界面</h3>
+        <p>Swyx 有一条窗口内更新，原文信息较短，先作为补充动态保留。 / Garry Tan 提到了智能体或编码工作流相关体验，适合放进开发工具和自动化产品线索里观察。 / Thibault Sottiaux 讨论了模型选择、成本或任务路由问题，重点是如何在质量、速度和价格之间做取舍。</p>
+        <p>为什么可能重要：这类更新说明，开发者不是只在尝鲜，而是在真的把智能体放进日常工作。新的问题随之出现：线程怎么管理、任务怎么筛选、本地与云端边界怎么解释、哪些步骤该交给模型。产品机会会从“能不能生成代码”转向“能不能把复杂工作流管顺”。</p>
+        <p class="meta">信息来源：<a href="#x-2">Swyx</a>，<a href="#x-8">Garry Tan</a>，<a href="#x-22">Thibault Sottiaux</a></p>
       </div>
 
       <div class="block">
-        <span class="label">模型人格与用户偏好</span>
-        <h3>对普通人而言，模型“人格”可能比智能更重要</h3>
-        <p>Peter Yang 认为对大多数普通用户来说，智能并非模型最重要的属性，人们更偏好“智能足够好 + 人格出色”的 AI。</p>
-        <p>为什么可能重要：这提示产品竞争点正从基准分数转向交互体验与人格设定，对面向大众的 AI 产品定位有直接参考意义。</p>
-        <p class="meta">信息来源：<a href="#x-9">Peter Yang</a></p>
+        <span class="label">内容形态与创作者互动</span>
+        <h3>内容和产品判断里，taste 正在变成一种需要训练的能力</h3>
+        <p>Zara Zhang 有一条窗口内更新，原文信息较短，先作为补充动态保留。</p>
+        <p>为什么可能重要：这条线索和产品有关：当 AI 让生成变便宜，真正稀缺的可能变成判断力、品味和选择能力。内容、软件、会议和社区都会更依赖背后的人如何筛选、组织和表达。</p>
+        <p class="meta">信息来源：<a href="#x-24">Zara Zhang</a></p>
       </div>
 
       <div class="block">
-        <span class="label">智能体原生软件与年度复盘</span>
-        <h3>Dan Shipper 复盘 2026 预测：智能体原生软件与知识工作者的终端迁移</h3>
-        <p>Dan Shipper 回顾一年前对 2026 的预测并逐条打分，涉及智能体原生软件之年、AI 订阅成为新的“手机流量套餐”、Cursor 预测失误、知识工作者离开终端、Proof 成为基准、两人“海盗+架构师”团队、公司级智能体优于个人智能体、AI 创造更多工作而非大规模失业等议题。</p>
-        <p>为什么可能重要：这是一份少见的公开自我纠错式年度复盘，可作为判断智能体产品形态与知识工作流变化方向的参照。</p>
-        <p class="meta">信息来源：<a href="#x-17">Dan Shipper</a></p>
-      </div>
-
-      <div class="block">
-        <span class="label">工程安全与系统化议题</span>
-        <h3>Vercel 更新安全指引，AI Engineer 公布 2027 首批议题</h3>
-        <p>Guillermo Rauch 表示已更新相关指引，P-256/Ed25519 正式弃用，并强调 Vercel 在安全上的保障；Swyx 公布 AI Engineer 2027 首批议题，覆盖评测、图、安全、前沿 AI、主权 AI、上下文（MCP）、结果引擎、可验证系统、System One 模型、产品工程与技术领导力，征稿即将截止。</p>
-        <p>为什么可能重要：两条信号共同指向工程侧的系统化补课：密码学基线更新与评测、安全、可验证系统等议题正在成为行业会议的正式主题。</p>
-        <p class="meta">信息来源：<a href="#x-3">Guillermo Rauch</a>，<a href="#x-7">Guillermo Rauch</a>，<a href="#x-10">Swyx</a></p>
-      </div>
-
-      <div class="block">
-        <span class="label">AI 在医疗与专业工作中的早期影响</span>
-        <h3>从患者提问质量到编码体验：AI 影响的早期指标</h3>
-        <p>Madhu Guru 提出 AI 对医疗的影响可能先体现在患者带着 AI 研究结果与医生对话的质量上，并分享两位医生对其 AI 研究笔记中假设与检查建议的认可；Aaron Levie 则认为编码是少数专家不愿回到过去的领域，因为时间从繁琐工作转向有趣部分，反馈周期从数月缩短到数天，并提到医生、建筑师、律师等也有类似迹象。</p>
-        <p>为什么可能重要：两者都在寻找 AI 影响的“先行指标”，而非等待滞后的结果数据，这对评估专业服务领域的实际收益有参考价值。</p>
-        <p class="meta">信息来源：<a href="#x-11">Madhu Guru</a>，<a href="#x-19">Aaron Levie</a></p>
+        <span class="label">其他补充信息</span>
+        <h3>还有一些更新更像补充信息，先保留但不强行解读</h3>
+        <p>Nikunj Kothari 有一条窗口内更新，原文信息较短，先作为补充动态保留。 / Swyx 有一条窗口内更新，原文信息较短，先作为补充动态保留。 / Peter Yang 有一条窗口内更新，原文信息较短，先作为补充动态保留。</p>
+        <p>为什么可能重要：不是所有窗口内更新都值得强行归纳成趋势。这里保留低信号或偏题内容，是为了让你知道信息源确实有更新，同时不把它包装成过度结论。</p>
+        <p class="meta">信息来源：<a href="#x-1">Nikunj Kothari</a>，<a href="#x-3">Swyx</a>，<a href="#x-4">Peter Yang</a>，<a href="#x-5">Peter Yang</a>，<a href="#x-6">Swyx</a>，<a href="#x-7">Amjad Masad</a>，<a href="#x-10">Thibault Sottiaux</a>，<a href="#x-11">Peter Yang</a></p>
       </div>
     </section>
 
@@ -109,136 +93,220 @@
       <h2>信息源更新概览</h2>
       <div class="source" id="x-updates"><span class="label">X 更新的信息</span>
         <div class="item" id="x-1">
-          <p class="meta">12/31 12:20</p>
-          <h3>Peter Yang 的 X 更新</h3>
-          <div class="quote">Peter Yang 推广其免费的 AI 与产品指南通讯，称已有 11 万以上订阅者。</div>
-          <p><a href="https://x.com/petergyang/status/2138490568531669016" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 14:16</p>
+          <h3>Nikunj Kothari 的 X 更新</h3>
+          <div class="quote">Nikunj Kothari 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/nikunj/status/2138882026581422112" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-2">
-          <p class="meta">12/31 12:13</p>
-          <h3>Thibault Sottiaux 的 X 更新</h3>
-          <div class="quote">Thibault Sottiaux 为 12 月过于密集的发布致歉，承认透明度不足；说明 Astra 的 3 倍用量在消耗中下降，限流由人工决定且本次由他本人关闭，承诺改善开发者体验。</div>
-          <p><a href="https://x.com/thsottiaux/status/2138488687654748540" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 13:33</p>
+          <h3>Swyx 的 X 更新</h3>
+          <div class="quote">Swyx 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/swyx/status/2138871308331160024" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-3">
-          <p class="meta">12/31 11:46</p>
-          <h3>Guillermo Rauch 的 X 更新</h3>
-          <div class="quote">Guillermo Rauch 表示已更新相关指引，P-256/Ed25519 正式弃用。</div>
-          <p><a href="https://x.com/rauchg/status/2138481898263556439" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 12:59</p>
+          <h3>Swyx 的 X 更新</h3>
+          <div class="quote">Swyx 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/swyx/status/2138862670401171589" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-4">
-          <p class="meta">12/31 10:21</p>
+          <p class="meta">01/01 12:50</p>
           <h3>Peter Yang 的 X 更新</h3>
-          <div class="quote">Peter Yang 预测 HBO 新版《哈利·波特》完结后热度将超过《权力的游戏》，并称结局已写好、适合与孩子一起看。</div>
-          <p><a href="https://x.com/petergyang/status/2138460521330598397" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <div class="quote">Peter Yang 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/petergyang/status/2138860397189124410" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-5">
-          <p class="meta">12/31 10:05</p>
-          <h3>Swyx 的 X 更新</h3>
-          <div class="quote">Swyx 批评 Pangram 的 AI 写作检测误报率过高，质疑句级检测宣传与“100% 置信度”说法，呼吁关注实际伤害而非纠缠措辞。</div>
-          <p><a href="https://x.com/swyx/status/2138456364330443216" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 12:21</p>
+          <h3>Peter Yang 的 X 更新</h3>
+          <div class="quote">Peter Yang 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/petergyang/status/2138853131857645775" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-6">
-          <p class="meta">12/31 09:59</p>
-          <h3>Zara Zhang 的 X 更新</h3>
-          <div class="quote">Zara Zhang 称在 48 小时内为 20 多人重设计了网站，作为圣诞礼物。</div>
-          <p><a href="https://x.com/zarazhangrui/status/2138455042109985173" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 12:20</p>
+          <h3>Swyx 的 X 更新</h3>
+          <div class="quote">Swyx 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/swyx/status/2138852796338524384" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-7">
-          <p class="meta">12/31 09:55</p>
-          <h3>Guillermo Rauch 的 X 更新</h3>
-          <div class="quote">Guillermo Rauch 表示 Vercel 在安全方面提供保障。</div>
-          <p><a href="https://x.com/rauchg/status/2138454083388518872" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 11:00</p>
+          <h3>Amjad Masad 的 X 更新</h3>
+          <div class="quote">Amjad Masad 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/amasad/status/2138832658750939422" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-8">
-          <p class="meta">12/31 09:45</p>
-          <h3>Guillermo Rauch 的 X 更新</h3>
-          <div class="quote">Guillermo Rauch 用“每粒沙是一个已合并的 PR”形容 2026 年的加速，并预期 2027 年更快。</div>
-          <p><a href="https://x.com/rauchg/status/2138451554386813098" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 10:30</p>
+          <h3>Garry Tan 的 X 更新</h3>
+          <div class="quote">Garry Tan 提到了智能体或编码工作流相关体验，适合放进开发工具和自动化产品线索里观察。</div>
+          <p><a href="https://x.com/garrytan/status/2138825052661711159" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-9">
-          <p class="meta">12/31 09:13</p>
-          <h3>Peter Yang 的 X 更新</h3>
-          <div class="quote">Peter Yang 认为对大多数普通人来说，模型智能不如“智能足够好 + 人格出色”重要。</div>
-          <p><a href="https://x.com/petergyang/status/2138443332359700723" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 10:29</p>
+          <h3>Garry Tan 的 X 更新</h3>
+          <div class="quote">Garry Tan 讨论了模型选择、成本或任务路由问题，重点是如何在质量、速度和价格之间做取舍。</div>
+          <p><a href="https://x.com/garrytan/status/2138824894683271242" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-10">
-          <p class="meta">12/31 08:26</p>
-          <h3>Swyx 的 X 更新</h3>
-          <div class="quote">Swyx 公布 AI Engineer 2027 首批议题，覆盖评测、图、安全、前沿 AI、主权 AI、上下文（MCP）、结果引擎、可验证系统、System One 模型、产品工程与技术领导力，征稿即将截止。</div>
-          <p><a href="https://x.com/swyx/status/2138431656059109403" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 09:10</p>
+          <h3>Thibault Sottiaux 的 X 更新</h3>
+          <div class="quote">Thibault Sottiaux 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/thsottiaux/status/2138805081932001443" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-11">
-          <p class="meta">12/31 07:18</p>
-          <h3>Madhu Guru 的 X 更新</h3>
-          <div class="quote">Madhu Guru 提出 AI 对医疗的影响可能先体现在患者与医生对话的质量上，并分享医生对其 AI 研究笔记中假设与检查建议的认可。</div>
-          <p><a href="https://x.com/realmadhuguru/status/2138414517575107061" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 09:00</p>
+          <h3>Peter Yang 的 X 更新</h3>
+          <div class="quote">Peter Yang 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/petergyang/status/2138802423875690544" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-12">
-          <p class="meta">12/31 06:26</p>
-          <h3>Zara Zhang 的 X 更新</h3>
-          <div class="quote">Zara Zhang 发布了一条链接，未附更多说明。</div>
-          <p><a href="https://x.com/zarazhangrui/status/2138401420961546547" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 08:56</p>
+          <h3>Guillermo Rauch 的 X 更新</h3>
+          <div class="quote">Guillermo Rauch 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/rauchg/status/2138801524147134531" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-13">
-          <p class="meta">12/31 06:26</p>
-          <h3>Zara Zhang 的 X 更新</h3>
-          <div class="quote">Zara Zhang 制作了 2027 年可打印日历。</div>
-          <p><a href="https://x.com/zarazhangrui/status/2138401350375633297" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 06:49</p>
+          <h3>Guillermo Rauch 的 X 更新</h3>
+          <div class="quote">Guillermo Rauch 讨论了模型选择、成本或任务路由问题，重点是如何在质量、速度和价格之间做取舍。</div>
+          <p><a href="https://x.com/rauchg/status/2138769433577611699" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-14">
-          <p class="meta">12/31 04:49</p>
-          <h3>Swyx 的 X 更新</h3>
-          <div class="quote">Swyx 提到 Latent Space 上有 AI Engineer 悉尼站演讲的完整幻灯片与视频。</div>
-          <p><a href="https://x.com/swyx/status/2138376846370885756" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 06:27</p>
+          <h3>Amjad Masad 的 X 更新</h3>
+          <div class="quote">Amjad Masad 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/amasad/status/2138763898761490819" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-15">
-          <p class="meta">12/31 01:54</p>
-          <h3>Matt Turck 的 X 更新</h3>
-          <div class="quote">Matt Turck 指出顶尖机构存在自我强化循环：常春藤录取已被预验证的孩子、顶级风投挑选最易被理解的创始人、顶级投行选择最可能被收购的公司。</div>
-          <p><a href="https://x.com/mattturck/status/2138332816811450601" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 06:21</p>
+          <h3>Guillermo Rauch 的 X 更新</h3>
+          <div class="quote">Guillermo Rauch 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/rauchg/status/2138762552817615127" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-16">
-          <p class="meta">12/30 23:49</p>
-          <h3>Nikunj Kothari 的 X 更新</h3>
-          <div class="quote">Nikunj Kothari 分享四代人相聚的感言，告别 Udaipur。</div>
-          <p><a href="https://x.com/nikunj/status/2138301538154291267" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 06:10</p>
+          <h3>Thibault Sottiaux 的 X 更新</h3>
+          <div class="quote">Thibault Sottiaux 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/thsottiaux/status/2138759663550452084" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-17">
-          <p class="meta">12/30 22:00</p>
-          <h3>Dan Shipper 的 X 更新</h3>
-          <div class="quote">Dan Shipper 复盘一年前对 2026 的预测并逐条打分，涉及智能体原生软件、AI 订阅、Cursor 预测失误、知识工作者离开终端、Proof 基准、两人团队、公司级智能体、AI 与就业等议题。</div>
-          <p><a href="https://x.com/danshipper/status/2138273921585774879" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 05:39</p>
+          <h3>Zara Zhang 的 X 更新</h3>
+          <div class="quote">Zara Zhang 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/zarazhangrui/status/2138751899969245523" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-18">
-          <p class="meta">12/30 16:16</p>
-          <h3>Amjad Masad 的 X 更新</h3>
-          <div class="quote">Amjad Masad 批评部分 AI 从业者的敌意立场，支持 Jensen Huang 关于 AI 应作为人类可控、人人可用的工具以及 AI 安全是可解决技术问题的观点。</div>
-          <p><a href="https://x.com/amasad/status/2138187559565971732" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <p class="meta">01/01 05:09</p>
+          <h3>Josh Woodward 的 X 更新</h3>
+          <div class="quote">Josh Woodward 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/joshwoodward/status/2138744417746125163" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div>
 
         <div class="item" id="x-19">
-          <p class="meta">12/30 14:33</p>
+          <p class="meta">01/01 03:11</p>
+          <h3>Zara Zhang 的 X 更新</h3>
+          <div class="quote">Zara Zhang 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/zarazhangrui/status/2138714722228937046" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-20">
+          <p class="meta">01/01 03:02</p>
+          <h3>Matt Turck 的 X 更新</h3>
+          <div class="quote">Matt Turck 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/mattturck/status/2138712457728172170" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-21">
+          <p class="meta">01/01 02:39</p>
+          <h3>Dan Shipper 的 X 更新</h3>
+          <div class="quote">Dan Shipper 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/danshipper/status/2138706645165203738" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-22">
+          <p class="meta">01/01 02:33</p>
+          <h3>Thibault Sottiaux 的 X 更新</h3>
+          <div class="quote">Thibault Sottiaux 讨论了模型选择、成本或任务路由问题，重点是如何在质量、速度和价格之间做取舍。</div>
+          <p><a href="https://x.com/thsottiaux/status/2138705110570336332" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-23">
+          <p class="meta">01/01 02:30</p>
+          <h3>Amjad Masad 的 X 更新</h3>
+          <div class="quote">Amjad Masad 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/amasad/status/2138704288365101503" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-24">
+          <p class="meta">01/01 02:07</p>
+          <h3>Zara Zhang 的 X 更新</h3>
+          <div class="quote">Zara Zhang 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/zarazhangrui/status/2138698515694109179" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-25">
+          <p class="meta">01/01 01:12</p>
           <h3>Aaron Levie 的 X 更新</h3>
-          <div class="quote">Aaron Levie 认为编码是少数专家不愿回到过去的领域，时间从繁琐工作转向有趣部分，反馈周期从数月缩短到数天，并提到医生、建筑师、律师等也有类似迹象。</div>
-          <p><a href="https://x.com/levie/status/2138161568659677228" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+          <div class="quote">Aaron Levie 讨论了模型选择、成本或任务路由问题，重点是如何在质量、速度和价格之间做取舍。</div>
+          <p><a href="https://x.com/levie/status/2138684821333537222" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-26">
+          <p class="meta">01/01 00:30</p>
+          <h3>Alex Albert 的 X 更新</h3>
+          <div class="quote">Alex Albert 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/alexalbert__/status/2138674067456798826" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-27">
+          <p class="meta">01/01 00:30</p>
+          <h3>Alex Albert 的 X 更新</h3>
+          <div class="quote">Alex Albert 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/alexalbert__/status/2138674055733813387" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-28">
+          <p class="meta">01/01 00:30</p>
+          <h3>Alex Albert 的 X 更新</h3>
+          <div class="quote">Alex Albert 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/alexalbert__/status/2138674043381583896" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-29">
+          <p class="meta">12/31 23:58</p>
+          <h3>Garry Tan 的 X 更新</h3>
+          <div class="quote">Garry Tan 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/garrytan/status/2138666217355489529" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-30">
+          <p class="meta">12/31 21:12</p>
+          <h3>Nikunj Kothari 的 X 更新</h3>
+          <div class="quote">Nikunj Kothari 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/nikunj/status/2138624397745553880" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-31">
+          <p class="meta">12/31 14:32</p>
+          <h3>Nan Yu 的 X 更新</h3>
+          <div class="quote">Nan Yu 有一条窗口内更新，原文信息较短，先作为补充动态保留。</div>
+          <p><a href="https://x.com/thenanyu/status/2138523793622478983" target="_blank" rel="noopener noreferrer">原始链接</a></p>
         </div></div>
       <div class="source" id="podcasts"><span class="label">播客</span><p>本窗口暂无播客更新。</p></div>
       <div class="source" id="blogs"><span class="label">博客</span><p>本窗口暂无博客更新。</p></div>
@@ -248,12 +316,10 @@
       <h2>产品与观点线索</h2>
       <div class="block">
         <ul>
-          <li>OpenAI 侧公开承认发布节奏与限流策略问题，并承诺改善开发者体验，说明配额与透明度正成为模型产品的运营竞争点。</li>
-<li>AI 写作检测工具被公开质疑误报率，检测类产品的可信度与宣传边界可能成为新的争议焦点。</li>
-<li>“智能足够好 + 人格出色”被视为普通用户偏好，提示面向大众的 AI 产品应重视人格设定与交互体验。</li>
-<li>智能体原生软件、公司级智能体优于个人智能体等观点，指向企业侧智能体产品的组织形态选择。</li>
-<li>Vercel 弃用 P-256/Ed25519 并强调安全保障，反映工程侧安全基线在持续更新。</li>
-<li>AI Engineer 2027 议题覆盖评测、安全、可验证系统、上下文（MCP）等，说明工程化与可验证性正成为行业会议主线。</li>
+          <li><strong>模型路由与成本效率：</strong>模型路由正在从工程细节变成应用层产品能力</li>
+<li><strong>智能体与开发工作流：</strong>智能体编码和开发工作流继续变得更上头，也更需要管理界面</li>
+<li><strong>内容形态与创作者互动：</strong>内容和产品判断里，taste 正在变成一种需要训练的能力</li>
+<li><strong>其他补充信息：</strong>还有一些更新更像补充信息，先保留但不强行解读</li>
         </ul>
       </div>
     </section>
@@ -262,12 +328,9 @@
       <h2>可继续观察的问题</h2>
       <div class="block">
         <ul>
-          <li>OpenAI 的限流与配额策略是否会随开发者反馈做出制度化调整，而非依赖人工干预？</li>
-<li>AI 写作检测工具在误报争议后，是否会公开更透明的置信度与评测方法？</li>
-<li>“人格优先”的模型偏好是否会转化为产品层面的差异化竞争，而非仅停留在讨论？</li>
-<li>公司级智能体与个人智能体的路线之争，会在 2027 年出现更明确的企业采用数据吗？</li>
-<li>AI 在医疗等专业领域的早期影响指标，是否会出现可量化的研究数据？</li>
-<li>AI Engineer 2027 的评测、安全与可验证系统议题，是否会形成可复用的工程标准？</li>
+          <li>今天出现的 agent 或工作流信号，是一次性动态，还是会连续几天被不同来源提到？</li>
+          <li>这些更新里提到的产品方向，是否对应明确用户场景，而不只是工具热度？</li>
+          <li>如果某个主题连续出现，是否值得单独整理成自己的信息源标签？</li>
         </ul>
       </div>
     </section>
