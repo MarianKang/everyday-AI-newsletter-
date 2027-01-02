@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everyday AI Newsletter｜2027-01-02</title>
+  <style>
+    :root { color-scheme: light; --bg:#f6f7f4; --paper:#fff; --ink:#1f2933; --muted:#667085; --line:#d9ded6; --accent:#1769aa; --soft:#eef4f7; --green:#2f6f4e; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { width: min(900px, calc(100% - 28px)); margin: 0 auto; padding: 30px 0 48px; }
+    header { padding: 10px 0 24px; border-bottom: 1px solid var(--line); }
+    h1 { margin: 8px 0 12px; font-size: clamp(30px, 6vw, 48px); line-height: 1.08; letter-spacing: 0; }
+    h2 { margin: 34px 0 12px; font-size: 23px; line-height: 1.3; letter-spacing: 0; }
+    h3 { margin: 0 0 8px; font-size: 18px; line-height: 1.35; letter-spacing: 0; }
+    p { margin: 0 0 13px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    .meta { color: var(--muted); font-size: 14px; }
+    .lede { max-width: 760px; font-size: 18px; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .toc a { display: inline-block; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); font-size: 14px; text-decoration: none; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+    .metric, .block, .source { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; }
+    .metric { display: block; padding: 13px 14px; color: var(--ink); text-decoration: none; }
+    .metric strong { display: block; font-size: 25px; line-height: 1.1; }
+    .block, .source { padding: 18px; margin-top: 14px; }
+    .label { display: inline-block; margin-bottom: 9px; color: var(--green); font-size: 13px; font-weight: 700; }
+    .item { padding-top: 13px; margin-top: 13px; border-top: 1px solid var(--line); }
+    .item:first-of-type { padding-top: 0; margin-top: 0; border-top: 0; }
+    .quote { padding: 12px 14px; margin: 10px 0 12px; border-left: 4px solid #9ab7c9; background: var(--soft); color: #273746; }
+    ul { margin: 8px 0 0; padding-left: 22px; }
+    li { margin: 8px 0; }
+    footer { margin-top: 34px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    @media (max-width: 680px) { main { width: min(100% - 24px, 900px); padding-top: 22px; } .grid { grid-template-columns: 1fr; } .block, .source { padding: 15px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="meta">本次实际执行：01/02 20:04，Asia/Shanghai；收录当前 feed 中此前未推送过、且不晚于该时点的信息。</p>
+      <h1>Everyday AI Newsletter｜2027-01-02</h1>
+      <p class="lede">本期信息源以 X 为主，整体呈现三条并行的线索：一是以 Grok 5 为代表的模型能力展示从代码、视频到游戏生成，正在把“创意到可运行产物”的链路压缩到一次提示；二是围绕智能体落地的讨论从技术尝鲜转向应用层与垂直解决方案，强调让智能体承接高目标、可自测进度的任务；三是产品与创业侧出现对“薄包装”和“法律是小市场”的重新定价，单季新增一亿美元净新增年度经常性收入成为反例。此外，Stewart Brand 去世引发对硅谷文化源头的集体追忆，属于本期的人文背景。</p>
+      <nav class="toc" aria-label="日报目录">
+        <a href="#what-happened">今天发生了什么</a>
+        <a href="#source-overview">信息源更新概览</a>
+        <a href="#product-signals">产品与观点线索</a>
+        <a href="#watch-questions">可继续观察的问题</a>
+      </nav>
+      <div class="grid">
+        <a class="metric" href="#x-updates"><strong>24</strong><span class="meta">X 更新的信息</span></a>
+        <a class="metric" href="#podcasts"><strong>0</strong><span class="meta">播客</span></a>
+        <a class="metric" href="#blogs"><strong>0</strong><span class="meta">博客</span></a>
+      </div>
+    </header>
+
+    <section id="what-happened">
+      <h2>今天发生了什么</h2>
+      
+      <div class="block">
+        <span class="label">智能体落地与应用层</span>
+        <h3>智能体从尝鲜走向应用层交付与高目标任务</h3>
+        <p>Aaron Levie 指出，应用层价值容易被低估：多数客户更愿意购买“解决方案”，希望有人替他们持续跟进最新模型、提示与技能趋势，并把最佳实践带进组织；垂直与应用层的看多逻辑是绝大多数公司在把智能体接入工作流时需要大量帮助。Peter Yang 则描述工作形态的变化：给智能体设定极其宏大的任务，并让它自己衡量进度，然后离开一天，回来看到惊人结果。Thariq 的新年判断是智能将变得充裕、对齐且人人可用。</p>
+        <p>为什么可能重要：从来源内容推断，竞争焦点正从“谁更会用模型”转向“谁能把智能体可靠地交付进组织流程”。应用层与垂直解决方案的机会在于替客户承担持续跟进和落地成本，而任务设定与自测进度可能成为新的工作技能。</p>
+        <p class="meta">信息来源：<a href="#x-11">Aaron Levie</a>，<a href="#x-12">Peter Yang</a>，<a href="#x-13">Thariq</a></p>
+      </div>
+
+      <div class="block">
+        <span class="label">产品与创业信号</span>
+        <h3>“薄包装”与“小市场”判断被单季业绩反例挑战</h3>
+        <p>Matt Turck 提到一家公司单季新增一亿美元净新增年度经常性收入、仅 12 月就新增 850 多家客户，并以此回应“只是个薄包装”和“法律是个小市场”的说法。Aditya Agarwal 表示自己过去六个月一直在深度参与一家令他兴奋的公司，并强调竞争就要全力以赴、不要一边抱怨难度或规则不公一边参赛。Guillermo Rauch 的 2027 预测则给出更宏观的产品判断：大量软件将被持续重写，企业会大规模采用“个人软件”，SaaS 让位于能把每位员工的愿望安全变成软件的智能体部署平台，编码仍是 AI 的主战场。</p>
+        <p>为什么可能重要：从来源内容推断，本期出现了对两类常见质疑的直接反证：应用层并非没有壁垒，垂直市场也未必小。同时，“个人软件”和智能体部署平台被提为 SaaS 之后的产品形态，值得作为创业方向持续跟踪。</p>
+        <p class="meta">信息来源：<a href="#x-23">Matt Turck</a>，<a href="#x-16">Aditya Agarwal</a>，<a href="#x-22">Aditya Agarwal</a>，<a href="#x-24">Guillermo Rauch</a></p>
+      </div>
+
+      <div class="block">
+        <span class="label">行业节奏与安全</span>
+        <h3>新年无新模型发布，网络安全威胁成为企业侧焦点</h3>
+        <p>Thibault Sottiaux 提到已是 2027 年而尚无新模型发布，并对新一年充满机会表示期待。Amjad Masad 则感谢团队在假期期间工作，帮助全球企业与政府客户应对上升的网络威胁。两条内容分别对应模型发布节奏的空窗与安全需求的持续升温。</p>
+        <p>为什么可能重要：从来源内容推断，模型发布的间歇期并不等于行业停滞，企业侧的安全与合规需求仍在推动团队持续投入；这也提示智能体与自动化能力进入政企场景时，安全会成为前置条件。</p>
+        <p class="meta">信息来源：<a href="#x-18">Thibault Sottiaux</a>，<a href="#x-8">Amjad Masad</a></p>
+      </div>
+
+      <div class="block">
+        <span class="label">人文与社区</span>
+        <h3>Stewart Brand 去世引发对硅谷文化源头的追忆</h3>
+        <p>Amjad Masad 回忆 Stewart Brand 团队在 1974 年《全球概览》终章封底印下的“Stay hungry. Stay foolish.”，并称他是让硅谷保持怪异的人。Guillermo Rauch 同样悼念 Stewart Brand，并提到自己发现并向《全球概览》出版物的数字档案捐款。Zara Zhang 发起“2026 年你读过最好的一本书，只能选一本”的提问；Dan Shipper 列出自己 2026 年读过的书，并坦承并未读完《尤利西斯》和《存在与时间》。Swyx 称一篇来自 Felicis 的文章会比自己活得更久。</p>
+        <p>为什么可能重要：从来源内容推断，这类内容不直接对应产品发布，但反映了社区对思想源头与阅读习惯的持续关注，也为理解当前 AI 创业者的价值取向提供了背景。</p>
+        <p class="meta">信息来源：<a href="#x-2">Amjad Masad</a>，<a href="#x-3">Guillermo Rauch</a>，<a href="#x-1">Zara Zhang</a>，<a href="#x-20">Dan Shipper</a>，<a href="#x-21">Dan Shipper</a>，<a href="#x-6">Swyx</a></p>
+      </div>
+
+      <div class="block">
+        <span class="label">个人动态与零散观点</span>
+        <h3>创业者的出行变动、心态提醒与未展开的分享</h3>
+        <p>Nikunj Kothari 因 overnight 消息取消迪拜行程并改订台北两晚，向社区征求推荐，随后又表示迪拜此行无缘、希望大家平安。Zara Zhang 提醒不要过早担心“如果没成功就不是问题、如果成功了也是可解决的问题”这类问题。Aditya Agarwal 称自己过去六个月一直在深度参与一家令他兴奋的公司。Swyx 与 Dan Shipper 各有未展开的链接分享。</p>
+        <p>为什么可能重要：从来源内容推断，这些内容多为个人动态与零散观点，信息密度有限，但可作为观察创业者关注点与社区氛围的补充。</p>
+        <p class="meta">信息来源：<a href="#x-7">Nikunj Kothari</a>，<a href="#x-9">Nikunj Kothari</a>，<a href="#x-4">Zara Zhang</a>，<a href="#x-17">Swyx</a>，<a href="#x-19">Dan Shipper</a></p>
+      </div>
+    </section>
+
+    <section id="source-overview">
+      <h2>信息源更新概览</h2>
+      <div class="source" id="x-updates"><span class="label">X 更新的信息</span>
+        <div class="item" id="x-1">
+          <p class="meta">01/02 14:16</p>
+          <h3>Zara Zhang 的 X 更新</h3>
+          <div class="quote">Zara Zhang 发起提问：2026 年你读过最好的一本书是什么，只能选一本。</div>
+          <p><a href="https://x.com/zarazhangrui/status/2139244444683825367" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-2">
+          <p class="meta">01/02 14:02</p>
+          <h3>Amjad Masad 的 X 更新</h3>
+          <div class="quote">Amjad Masad 悼念 Stewart Brand，回忆其团队在 1974 年《全球概览》终章封底印下“Stay hungry. Stay foolish.”，并称他让硅谷保持怪异。</div>
+          <p><a href="https://x.com/amasad/status/2139240977022025917" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-3">
+          <p class="meta">01/02 12:37</p>
+          <h3>Guillermo Rauch 的 X 更新</h3>
+          <div class="quote">Guillermo Rauch 悼念 Stewart Brand，并提到自己发现并向《全球概览》出版物的数字档案捐款。</div>
+          <p><a href="https://x.com/rauchg/status/2139219494052704761" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-4">
+          <p class="meta">01/02 12:29</p>
+          <h3>Zara Zhang 的 X 更新</h3>
+          <div class="quote">Zara Zhang 提醒不要过早担心那些“没成功就不是问题、成功了也可解决”的问题。</div>
+          <p><a href="https://x.com/zarazhangrui/status/2139217597107433669" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-5">
+          <p class="meta">01/02 12:24</p>
+          <h3>Peter Yang 的 X 更新</h3>
+          <div class="quote">Peter Yang 认为 Grok 5 及后续模型将永久改变游戏行业，个人可以为少数朋友做游戏并当天联机迭代，并举例 SpaceXAI 工程师用提示词做出类似 Diablo 的效果。</div>
+          <p><a href="https://x.com/petergyang/status/2139216297150099637" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-6">
+          <p class="meta">01/02 11:43</p>
+          <h3>Swyx 的 X 更新</h3>
+          <div class="quote">Swyx 称一篇来自 Felicis 的文章会比自己活得更久，并附上链接。</div>
+          <p><a href="https://x.com/swyx/status/2139206040801743093" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-7">
+          <p class="meta">01/02 11:37</p>
+          <h3>Nikunj Kothari 的 X 更新</h3>
+          <div class="quote">Nikunj Kothari 表示原行程因故未能成行，改订台北两晚，并向社区征求推荐。</div>
+          <p><a href="https://x.com/nikunj/status/2139204414141612361" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-8">
+          <p class="meta">01/02 10:15</p>
+          <h3>Amjad Masad 的 X 更新</h3>
+          <div class="quote">Amjad Masad 感谢团队假期工作，帮助全球企业与政府客户应对上升的网络威胁。</div>
+          <p><a href="https://x.com/amasad/status/2139183839281020972" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-9">
+          <p class="meta">01/02 09:45</p>
+          <h3>Nikunj Kothari 的 X 更新</h3>
+          <div class="quote">Nikunj Kothari 表示迪拜之行因 overnight 消息无缘，希望大家平安、日后再见。</div>
+          <p><a href="https://x.com/nikunj/status/2139176326489833954" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-10">
+          <p class="meta">01/02 09:44</p>
+          <h3>Peter Yang 的 X 更新</h3>
+          <div class="quote">Peter Yang 展示一段“疯言疯语”被 Grok 5 一次性变成成品的效果。</div>
+          <p><a href="https://x.com/petergyang/status/2139175902529605655" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-11">
+          <p class="meta">01/02 09:33</p>
+          <h3>Aaron Levie 的 X 更新</h3>
+          <div class="quote">Aaron Levie 认为应用层价值被低估：多数客户更愿意购买“解决方案”，希望有人持续跟进最新模型与最佳实践；垂直与应用层的看多逻辑是企业在把智能体接入工作流时需要大量帮助。</div>
+          <p><a href="https://x.com/levie/status/2139173126785396990" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-12">
+          <p class="meta">01/02 08:50</p>
+          <h3>Peter Yang 的 X 更新</h3>
+          <div class="quote">Peter Yang 描述工作趋势：给智能体设定极其宏大的任务并让它自己衡量进度，然后离开一天，回来看到惊人结果。</div>
+          <p><a href="https://x.com/petergyang/status/2139162280231395544" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-13">
+          <p class="meta">01/02 08:27</p>
+          <h3>Thariq 的 X 更新</h3>
+          <div class="quote">Thariq 的新年判断：智能将变得充裕、对齐且人人可用。</div>
+          <p><a href="https://x.com/trq212/status/2139156505916268610" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-14">
+          <p class="meta">01/02 07:07</p>
+          <h3>Guillermo Rauch 的 X 更新</h3>
+          <div class="quote">Guillermo Rauch 让 Grok 5 制作“生命如何开始、我们如何走到今天”的视频，模型自己写故事、写渲染代码、反思、批评并迭代，随后又追问“一切如何结束”。</div>
+          <p><a href="https://x.com/rauchg/status/2139136403187630309" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-15">
+          <p class="meta">01/02 05:33</p>
+          <h3>Swyx 的 X 更新</h3>
+          <div class="quote">Swyx 分享 Grok 5 以“脑腐”风格解释 GPU 的内容。</div>
+          <p><a href="https://x.com/swyx/status/2139112765365293434" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-16">
+          <p class="meta">01/02 05:21</p>
+          <h3>Aditya Agarwal 的 X 更新</h3>
+          <div class="quote">Aditya Agarwal 称自己过去六个月一直在深度参与一家令他兴奋的公司。</div>
+          <p><a href="https://x.com/adityaag/status/2139109860973400267" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-17">
+          <p class="meta">01/02 05:12</p>
+          <h3>Swyx 的 X 更新</h3>
+          <div class="quote">Swyx 分享了一条未附说明的链接。</div>
+          <p><a href="https://x.com/swyx/status/2139107492051529793" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-18">
+          <p class="meta">01/02 04:20</p>
+          <h3>Thibault Sottiaux 的 X 更新</h3>
+          <div class="quote">Thibault Sottiaux 提到已是 2027 年而尚无新模型发布，并对新一年充满机会表示期待。</div>
+          <p><a href="https://x.com/thsottiaux/status/2139094543618515440" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-19">
+          <p class="meta">01/02 04:06</p>
+          <h3>Dan Shipper 的 X 更新</h3>
+          <div class="quote">Dan Shipper 分享了一条标注为“已分类”的链接。</div>
+          <p><a href="https://x.com/danshipper/status/2139090921568522544" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-20">
+          <p class="meta">01/02 03:46</p>
+          <h3>Dan Shipper 的 X 更新</h3>
+          <div class="quote">Dan Shipper 澄清自己并未读完《尤利西斯》和《存在与时间》，以免被误认为已读完。</div>
+          <p><a href="https://x.com/danshipper/status/2139085912701071372" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-21">
+          <p class="meta">01/02 03:46</p>
+          <h3>Dan Shipper 的 X 更新</h3>
+          <div class="quote">Dan Shipper 列出自己 2026 年读过的所有书。</div>
+          <p><a href="https://x.com/danshipper/status/2139085778428805616" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-22">
+          <p class="meta">01/02 02:48</p>
+          <h3>Aditya Agarwal 的 X 更新</h3>
+          <div class="quote">Aditya Agarwal 表示若要竞争就全力以赴争取胜利，不要一边抱怨难度或规则不公一边参赛。</div>
+          <p><a href="https://x.com/adityaag/status/2139071315521024218" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-23">
+          <p class="meta">01/02 02:02</p>
+          <h3>Matt Turck 的 X 更新</h3>
+          <div class="quote">Matt Turck 提到一家公司单季新增一亿美元净新增年度经常性收入、仅 12 月就新增 850 多家客户，并以此回应“只是个薄包装”和“法律是个小市场”的说法。</div>
+          <p><a href="https://x.com/mattturck/status/2139059659088781751" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div>
+
+        <div class="item" id="x-24">
+          <p class="meta">01/01 18:44</p>
+          <h3>Guillermo Rauch 的 X 更新</h3>
+          <div class="quote">Guillermo Rauch 给出 2027 预测：大量软件将被持续重写；网络安全战后会更强；完美软件变得可行；企业大规模采用“个人软件”，SaaS 让位于智能体部署平台；编码仍是 AI 主战场；标准 AI 工具链将大幅变化；Anthropic 将重新赢得开发者信任；编程语言、类型系统与编译器领域持续创新。</div>
+          <p><a href="https://x.com/rauchg/status/2138949567148433826" target="_blank" rel="noopener noreferrer">原始链接</a></p>
+        </div></div>
+      <div class="source" id="podcasts"><span class="label">播客</span><p>本窗口暂无播客更新。</p></div>
+      <div class="source" id="blogs"><span class="label">博客</span><p>本窗口暂无博客更新。</p></div>
+    </section>
+
+    <section id="product-signals">
+      <h2>产品与观点线索</h2>
+      <div class="block">
+        <ul>
+          <li>Grok 5 被用于端到端生成视频、游戏与解释性内容，模型自行写代码、反思与迭代，显示“一次提示到可运行产物”的链路在缩短。</li>
+<li>应用层与垂直解决方案被强调为智能体落地的关键环节，客户愿意为“有人持续跟进最新进展”付费。</li>
+<li>“个人软件”与智能体部署平台被提为 SaaS 之后的产品形态，企业希望把每位员工的愿望安全地变成软件。</li>
+<li>单季一亿美元净新增年度经常性收入与 12 月 850 多家新客户，构成对“薄包装”“小市场”判断的反例。</li>
+<li>网络安全威胁上升，企业与政府客户在假期期间仍需持续应对，安全能力成为智能体进入政企场景的前置条件。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="watch-questions">
+      <h2>可继续观察的问题</h2>
+      <div class="block">
+        <ul>
+          <li>Grok 5 在游戏与视频生成上的演示，能否转化为可复用的创作工具与稳定分发渠道？</li>
+<li>应用层公司如何在模型快速迭代中建立壁垒，而不只是替客户跟进最新提示与技能趋势？</li>
+<li>“个人软件”与智能体部署平台会以何种形态替代或补充现有 SaaS？</li>
+<li>单季一亿美元净新增年度经常性收入的公司，其增长来自垂直深度还是渠道效率？</li>
+<li>在模型发布空窗期，企业侧的安全与合规需求会如何影响智能体的部署节奏？</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <p>Generated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders</p>
+    </footer>
+  </main>
+</body>
+</html>
